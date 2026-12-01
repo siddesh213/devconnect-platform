@@ -1,0 +1,39 @@
+
+#root {
+  min-height: 100vh;
+}
+
+.auth-container {
+  min-height: 100vh;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  background: #f8fafc;
+}
+
+@media (max-width: 900px) {
+  .auth-container {
+    grid-template-columns: 1fr;
+  }
+
+  .brand-section {
+    min-height: auto;
+  }
+
+  .developer-illustration {
+    display: none;
+  }
+
+  .brand-logo {
+    margin-bottom: 30px;
+  }
+
+  .brand-message h2 {
+    font-size: 36px;
+  }
+}
+
+@media (max-width: 480px) {
+  .brand-section {
+    padding: 30px 24px;
+  }
+}
